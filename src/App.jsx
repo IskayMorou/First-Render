@@ -9,28 +9,30 @@ function App() {
 
   return (
     <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>mein erstes prohekt</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
+
+      <section>
+        <h1>mein erstes projekt</h1>
+          <button
           type="button"
           className="counter"
           onClick={() => setCount((count) => count + 1)}
         >
           Count is {count}
         </button>
+
       </section>
 
-      <div className="ticks"></div>
+      <section>
+        <button
+            type="button"
+            className='myFirstButton'
+            onClick={()=> alert("hello World")}
+            > My alert button</button>
+
+      </section>
+
+
+      <div className="ticks">test</div>
 
       <section id="next-steps">
         <div id="docs">
